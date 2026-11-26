@@ -37,7 +37,7 @@ The system provides dedicated functionality for:
 * 💳 Online Payments
 * 🤖 AI Medical Assistant
 
-The platform combines a modern **React frontend**, scalable **Node.js/Express backend**, **MongoDB database**, and a **Python + LangGraph + Groq AI layer**.
+The platform combines a modern **React frontend**, scalable **Node.js/Express backend**, **MongoDB database**, and a **Python + GenAI + Groq AI layer**.
 
 ---
 
