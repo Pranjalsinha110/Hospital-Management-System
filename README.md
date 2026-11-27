@@ -192,7 +192,7 @@ For unrelated questions, the assistant responds with a healthcare-domain restric
 | ⚛️ React.js          | Frontend UI         |
 | 🧭 React Router      | Client-side routing |
 | 🎨 CSS3              | Responsive styling  |
-| 🔗 Axios             | API communication   |
+| 🔗 Fetch             | API communication   |
 | 💳 Razorpay Checkout | Payment integration |
 
 ---
