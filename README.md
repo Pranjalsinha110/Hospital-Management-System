@@ -723,7 +723,7 @@ Please keep contributions clean, documented, and focused.
 
 This project is currently available for educational and development purposes.
 
-Add an appropriate open-source license if you plan to distribute the project publicly.
+
 
 ---
 
